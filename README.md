@@ -4,7 +4,7 @@
 
 Full-stack software engineer. I build web applications with TypeScript, React, and .NET, and explore applied machine learning and agentic dev workflows.
 
-- **Currently:** Software engineering intern at Ihlas, working on full-stack web apps and internal tooling
+- **Currently:** Software engineering intern at Ihlas Holding, working on full-stack web apps and internal tooling
 - **Focus:** TypeScript, React, ASP.NET Core, PostgreSQL, and deep learning models
 
 #### Selected Projects
